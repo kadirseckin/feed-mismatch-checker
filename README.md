@@ -1,4 +1,4 @@
-# ReliaScrape Feed Mismatch Checker for WooCommerce
+# Feed Mismatch Checker for WooCommerce
 
 A product costs $49 in WooCommerce, but Google Shopping still shows $79. Which price should you fix?
 
@@ -17,10 +17,6 @@ A product costs $49 in WooCommerce, but Google Shopping still shows $79. Which p
 4. Enable product page checks to compare the structured data. Run the check and export the results as CSV.
 
 The plugin reads your feed and store. It does not edit products or sign in to Merchant Center. [Pro](https://kadirseckin.github.io/feed-mismatch-checker/#pro) adds scheduled comparisons and email alerts for one feed URL.
-
-## Upgrading from Free 0.1.3 or earlier
-
-Free 0.1.4 uses a new plugin folder. Back up the store and deactivate the old checker before activating the new one. Check your settings and latest report before removing the old version. Use Pro 0.3.0-beta5 or later with this release. Deactivating Pro clears its schedule and history.
 
 ## Report a problem
 
